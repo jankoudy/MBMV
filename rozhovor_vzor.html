@@ -10,7 +10,38 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
+<!-- INFORMAČNÍ POPUP -->
+<div class="popup-overlay" id="infoPopup">
+    <div class="popup-window">
+        <div class="popup-icon">✦</div>
+
+        <p class="popup-label">DŮLEŽITÉ UPOZORNĚNÍ</p>
+
+        <h2>Důležité informace před akcí:</h2>
+
+        <div class="popup-text">
+            <p>
+                Sraz je v <strong>11:00</strong> v Krušovické pivnici (kdo by nešel na výlet, tak kolem 14:00 na zahradě).
+            </p>
+            <p>
+                Vezměte si pohodlné boty a teplé oblečení (nepůjdeme jenom po asfaltu, ale nic hrozného to nebude).
+            </p>
+            <p>
+                Každý vezměte něco <strong>na gril</strong> (maso, klobása, sýr), o ostatní bude postaráno.
+            </p>
+            <p>
+                Vyřiďte ženám a maminkám, že tato sobota patří <strong>bundě Marka Vachty</strong>.
+            </p>
+        </div>
+
+        <button class="popup-button" id="closePopup">
+            Rozumím, pokračovat
+            <span>→</span>
+        </button>
+    </div>
+</div>
 <body>
   <main class="page-shell">
     <header class="hero" aria-label="Úvodní fotografie">

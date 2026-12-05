@@ -18,3 +18,26 @@
     }, interval);
   }
 })();
+
+
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const popup = document.getElementById("infoPopup");
+    const closeButton = document.getElementById("closePopup");
+
+    if (!popup || !closeButton) return;
+
+    // Zablokování posouvání stránky
+    document.body.style.overflow = "hidden";
+
+    // Zavření okna tlačítkem
+    closeButton.addEventListener("click", function () {
+
+        popup.style.display = "none";
+
+        // Opětovné povolení posouvání stránky
+        document.body.style.overflow = "";
+    });
+
+});
